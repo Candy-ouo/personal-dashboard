@@ -1,0 +1,4 @@
+@import 'tailwindcss';
+
+/* 让 dark: 变体跟随 <html class="dark">，而不是系统主题 */
+@custom-variant dark (&:where(.dark, .dark *));
