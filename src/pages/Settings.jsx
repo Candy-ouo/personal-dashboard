@@ -130,7 +130,7 @@ function Settings() {
                   handleSaveCity();
                 }
               }}
-              placeholder="输入城市，例如：北京"
+              placeholder="输入城市，例如：Beijing"
               className="flex-1 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-slate-700 outline-none transition placeholder:text-slate-400 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:focus:ring-blue-500/20"
             />
 

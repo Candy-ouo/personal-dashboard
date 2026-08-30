@@ -7,7 +7,7 @@ export const useStore = create(
       // State
       tasks: [],
       theme: 'light',
-      city: '北京',
+      city: 'Beijing',
       note: '',
       // Task Action
       addTask: (task) => {
