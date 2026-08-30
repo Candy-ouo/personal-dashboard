@@ -132,7 +132,7 @@ function About() {
           </div>
 
           <a
-            href="https://github.com/YOUR_USERNAME/YOUR_REPOSITORY"
+            href="https://github.com/Candy-ouo/personal-dashboard"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-2.5 text-sm font-medium text-white transition hover:bg-slate-700 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
