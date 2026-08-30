@@ -58,4 +58,4 @@ src/
 
 ## 在线演示
 
-🚧 待部署到 Vercel 后补充线上链接。
+🔗 [personal-dashboard-lilac-xi.vercel.app](https://personal-dashboard-lilac-xi.vercel.app/)
